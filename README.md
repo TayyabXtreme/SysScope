@@ -2,12 +2,19 @@
 
 SysScope is a desktop system monitor built with Python and Tkinter. It provides a clean, card-based dashboard for CPU/RAM/Disk usage, a live process list with sorting and search, and performance graphs backed by matplotlib.
 
+Repo: https://github.com/TayyabXtreme/SysScope
+
 ## Highlights
 - Dashboard gauges for CPU, RAM, and Disk usage
 - System summary, memory, and network cards
 - Process list with search, sorting, and kill action
 - Live performance graphs for CPU and RAM history
 - Dark theme with consistent typography and spacing
+
+## Screenshots
+![Dashboard](assets/dashboard.png)
+![Processes](assets/process.png)
+![Performance](assets/performance.png)
 
 ## Tech Stack
 - UI: Tkinter
@@ -19,14 +26,21 @@ SysScope is a desktop system monitor built with Python and Tkinter. It provides 
 - A Python version compatible with the pinned requirements in requirements.txt
 - Tkinter (ships with most Python distributions)
 
+## Quick Start
+Clone the repo:
+
+```bash
+git clone https://github.com/TayyabXtreme/SysScope.git
+cd SysScope
+```
+
 Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run
-From the project root:
+Run the app:
 
 ```bash
 python main.py
