@@ -31,7 +31,7 @@ class CircularGauge(tk.Canvas):
         r_inner = r_outer - 14
         line_width = 14
 
-        self.create_oval(
+        self.create_arc(
             cx - r_outer, cy - r_outer,
             cx + r_outer, cy + r_outer,
             outline=self.track_color, width=line_width, style="arc",
